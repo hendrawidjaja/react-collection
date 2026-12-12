@@ -35,6 +35,7 @@ Override any design token:
 |---|---|
 | `Button` | Variants `primary/secondary/danger/ghost/plain/icon`, sizes `sm–xl`, `isLoading` (skeleton shimmer), `fullWidth`, `ref` as a prop |
 | `OtpInput` | One-digit boxes: auto-advance, paste spreading, arrows, Backspace, `onComplete` |
+| `SegmentedControl` | Toggle-button group; `appearance="pill"` or `"tabs"` |
 | `Badge`, `StatusBadge` | Tone pill; `StatusBadge` maps `snake_case` statuses to tones |
 | `EmptyState` | Empty list placeholder with icon, title, description, CTA slot |
 | `Skeleton`, `Loading` | Shimmer block and an accessible loading region. The only loading indicator in the package (no spinners). |
@@ -48,7 +49,9 @@ Override any design token:
 | `useKeyPress`, `useEscapeKey` | Document key listener, case-insensitive, stable handler ref, `enabled` flag |
 | `useOutsideClick` | Callback on pointerdown outside a ref |
 | `useMediaQuery`, `useIsMobile` | `useSyncExternalStore` media query, `null` until hydrated |
+| `useTheme`, `createThemeStore`, `themeInitScript` | Persisted light/dark theme, OS fallback, no-flash `<head>` script |
 | `useConfirm` | Headless state for `ConfirmModal`, awaits async `onConfirm` |
+| `useCopyToClipboard` | `copy(value)` + `copied` flag |
 | `useServerTime` | Ticking server-aligned `now` for countdowns |
 | `useMounted` | `true` after hydration |
 
