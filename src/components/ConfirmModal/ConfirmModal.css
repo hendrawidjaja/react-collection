@@ -1,0 +1,5 @@
+/* Confirm modal */
+.rc-confirm__body {
+  color: var(--rc-muted);
+  margin: 0;
+}

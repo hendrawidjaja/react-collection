@@ -35,6 +35,8 @@ Override any design token:
 |---|---|
 | `Button` | Variants `primary/secondary/danger/ghost/plain/icon`, sizes `sm–xl`, `isLoading` (skeleton shimmer), `fullWidth`, `ref` as a prop |
 | `Modal` | Native `<dialog>`: top layer, focus trap, ESC, backdrop close (`closedby` + pointer fallback), `actions` / `footer` / `footerStart`, scroll lock, children unmount when closed |
+| `ConfirmModal` | Yes/No dialog with `tone="danger"` and `busy` state |
+| `ToggleTheme` | Light/dark button, hydration-safe |
 | `OtpInput` | One-digit boxes: auto-advance, paste spreading, arrows, Backspace, `onComplete` |
 | `SegmentedControl` | Toggle-button group; `appearance="pill"` or `"tabs"` |
 | `Badge`, `StatusBadge` | Tone pill; `StatusBadge` maps `snake_case` statuses to tones |
@@ -79,6 +81,20 @@ Override any design token:
 ## Examples
 
 ```tsx
+// Confirm before an async delete
+const { confirm, props } = useConfirm();
+<Button variant="danger" onClick={() => confirm({
+  title: "Delete event?", body: "This cannot be undone.", tone: "danger",
+  onConfirm: () => api.delete(id),
+})}>Delete</Button>
+<ConfirmModal {...props} />
+
+// Theme with no flash (Next.js app/layout.tsx)
+<html suppressHydrationWarning>
+  <head><script dangerouslySetInnerHTML={{ __html: themeInitScript() }} /></head>
+  <body><ToggleTheme />{children}</body>
+</html>
+
 // Server-aligned countdown
 const clock = createServerClock(() => fetch("/api/time").then((r) => r.json()).then((d) => d.serverTime));
 function Countdown({ at }: { at: string }) {

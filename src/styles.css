@@ -2,6 +2,7 @@
 @import "./base.css";
 @import "./components/Badge/Badge.css";
 @import "./components/Button/Button.css";
+@import "./components/ConfirmModal/ConfirmModal.css";
 @import "./components/EditableTitle/EditableTitle.css";
 @import "./components/EmptyState/EmptyState.css";
 @import "./components/Modal/Modal.css";

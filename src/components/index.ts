@@ -1,6 +1,7 @@
 export * from "./Badge";
 export * from "./Box";
 export * from "./Button";
+export * from "./ConfirmModal";
 export * from "./EditableTitle";
 export * from "./EmptyState";
 export * from "./Modal";
@@ -8,3 +9,4 @@ export * from "./OtpInput";
 export * from "./SegmentedControl";
 export * from "./Skeleton";
 export * from "./Toast";
+export * from "./ToggleTheme";
