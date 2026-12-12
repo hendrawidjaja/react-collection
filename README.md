@@ -27,6 +27,21 @@ Override any design token:
 :root { --rc-accent: #0ea5e9; --rc-radius: 6px; --rc-font: "Inter", sans-serif; }
 ```
 
+## What's inside
+
+### Hooks (`/hooks`)
+
+| Item | What it does |
+|---|---|
+| `useOutsideClick` | Callback on pointerdown outside a ref |
+
+### Utils (`/utils`, server-safe)
+
+| Item | What it does |
+|---|---|
+| `copyToClipboard`, `toClipboardText` | Never-throwing clipboard copy |
+| `isValidUuid`, `isValidSlug`, `isValidEmail`, `isNonEmpty`, `matchesBlacklist`, `normalizeName` | Validators; leetspeak-aware blacklist |
+
 ## Develop and publish
 
 Linting and formatting use [Biome](https://biomejs.dev) (no ESLint or Prettier): 2-space indent, 100-char lines, double quotes, semicolons, trailing commas, sorted imports/JSX attributes/interface members, and the recommended rule set. `bun run ci` runs Biome and the type check without changing any files, and `bun publish` runs it first.
