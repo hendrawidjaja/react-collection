@@ -1,0 +1,49 @@
+# @hendrawidjaja/react-collection
+
+Reusable React components, hooks and TypeScript utilities.
+
+- **Zero runtime dependencies.** Only `react` / `react-dom` (>= 19) as peers.
+- **Tree-shakable subpaths:** `/components`, `/hooks`, `/utils`, plus the root export.
+- **Next.js ready:** hook and component bundles carry `"use client"`; `/utils` is server-safe.
+- **Modern React 19 only:** no `forwardRef` (`ref` is a regular prop), no `Context.Provider` (context renders as its own provider, read with `use()`), no `defaultProps`, class components or legacy context.
+- **Themeable CSS:** every component keeps its own stylesheet next to it (`src/components/<Name>/<Name>.css`); all are bundled into one `styles.css` driven by `--rc-*` variables, with dark mode on `[data-theme="dark"]`.
+
+## Install
+
+```bash
+bun add @hendrawidjaja/react-collection
+# or: pnpm add @hendrawidjaja/react-collection
+```
+
+```tsx
+import "@hendrawidjaja/react-collection/styles.css"; // once, e.g. in app/layout.tsx
+import { /* components, hooks, utils */ } from "@hendrawidjaja/react-collection";
+// or narrower: "@hendrawidjaja/react-collection/components" | "/hooks" | "/utils"
+```
+
+Override any design token:
+
+```css
+:root { --rc-accent: #0ea5e9; --rc-radius: 6px; --rc-font: "Inter", sans-serif; }
+```
+
+## Develop and publish
+
+Linting and formatting use [Biome](https://biomejs.dev) (no ESLint or Prettier): 2-space indent, 100-char lines, double quotes, semicolons, trailing commas, sorted imports/JSX attributes/interface members, and the recommended rule set. `bun run ci` runs Biome and the type check without changing any files, and `bun publish` runs it first.
+
+This repo uses [Bun](https://bun.sh).
+
+```bash
+bun install
+bun run check        # Biome: format, lint, organize imports (auto-fix)
+bun run typecheck
+bun run build        # dist/ with ESM + CJS + .d.ts + styles.css
+bun pm pack --dry-run   # inspect what would be published
+bun publish          # signs in to npmjs.org if needed; access is "public" for the scoped name
+```
+
+pnpm works too: `pnpm install`, `pnpm build`, `pnpm publish`.
+
+## License
+
+MIT

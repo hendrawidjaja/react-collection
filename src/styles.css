@@ -1,0 +1,2 @@
+/* Entry stylesheet: shared tokens, then each component's own CSS. tsup bundles it. */
+@import "./base.css";
