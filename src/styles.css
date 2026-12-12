@@ -2,3 +2,4 @@
 @import "./base.css";
 @import "./components/EmptyState/EmptyState.css";
 @import "./components/OtpInput/OtpInput.css";
+@import "./components/Skeleton/Skeleton.css";

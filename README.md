@@ -35,6 +35,7 @@ Override any design token:
 |---|---|
 | `OtpInput` | One-digit boxes: auto-advance, paste spreading, arrows, Backspace, `onComplete` |
 | `EmptyState` | Empty list placeholder with icon, title, description, CTA slot |
+| `Skeleton`, `Loading` | Shimmer block and an accessible loading region. The only loading indicator in the package (no spinners). |
 
 ### Hooks (`/hooks`)
 
@@ -42,6 +43,7 @@ Override any design token:
 |---|---|
 | `useKeyPress`, `useEscapeKey` | Document key listener, case-insensitive, stable handler ref, `enabled` flag |
 | `useOutsideClick` | Callback on pointerdown outside a ref |
+| `useMediaQuery`, `useIsMobile` | `useSyncExternalStore` media query, `null` until hydrated |
 | `useConfirm` | Headless state for `ConfirmModal`, awaits async `onConfirm` |
 | `useMounted` | `true` after hydration |
 
@@ -53,9 +55,11 @@ Override any design token:
 | `formatCurrency`, `formatIDR` | `Intl` money formatting, NaN-safe |
 | `formatDateInZone` | Format in a fixed IANA zone (default Asia/Jakarta) |
 | `countdownLabel` | `HH:MM:SS` / `Nd HH:MM:SS` |
+| `toInstant`, `isHappeningSoon` | `datetime-local` → zoned ISO; "starts soon" window |
 | `createServerClock` | Device clock corrected by server time |
 | `copyToClipboard`, `toClipboardText` | Never-throwing clipboard copy |
 | `isValidUuid`, `isValidSlug`, `isValidEmail`, `isNonEmpty`, `matchesBlacklist`, `normalizeName` | Validators; leetspeak-aware blacklist |
+| `sanitizeRichText`, `toRenderableHtml`, `escapeHtml`, `isSafeUrl`, … | Allowlist HTML sanitizer for `dangerouslySetInnerHTML` |
 
 ## Develop and publish
 
