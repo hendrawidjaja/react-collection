@@ -47,6 +47,7 @@ Override any design token:
 | `useOutsideClick` | Callback on pointerdown outside a ref |
 | `useMediaQuery`, `useIsMobile` | `useSyncExternalStore` media query, `null` until hydrated |
 | `useConfirm` | Headless state for `ConfirmModal`, awaits async `onConfirm` |
+| `useServerTime` | Ticking server-aligned `now` for countdowns |
 | `useMounted` | `true` after hydration |
 
 ### Utils (`/utils`, server-safe)
@@ -60,9 +61,23 @@ Override any design token:
 | `toInstant`, `isHappeningSoon` | `datetime-local` → zoned ISO; "starts soon" window |
 | `createServerClock` | Device clock corrected by server time |
 | `copyToClipboard`, `toClipboardText` | Never-throwing clipboard copy |
+| `getBrowserInfo`, `getSystemInfo`, `getGeolocation` | UA and location helpers |
 | `detectMimeFromBytes`, `isAllowedMime` | Magic-number file type check |
 | `isValidUuid`, `isValidSlug`, `isValidEmail`, `isNonEmpty`, `matchesBlacklist`, `normalizeName` | Validators; leetspeak-aware blacklist |
 | `sanitizeRichText`, `toRenderableHtml`, `escapeHtml`, `isSafeUrl`, … | Allowlist HTML sanitizer for `dangerouslySetInnerHTML` |
+| `randomHex` | Crypto-random hex id/slug |
+| `trackPointer`, `arrowStep`, `movePosition`, `clampPercent`, `dropTargetAt` | Pointer drag + keyboard nudge helpers |
+
+## Examples
+
+```tsx
+// Server-aligned countdown
+const clock = createServerClock(() => fetch("/api/time").then((r) => r.json()).then((d) => d.serverTime));
+function Countdown({ at }: { at: string }) {
+  const { now } = useServerTime(clock);
+  return <span>{countdownLabel(at, now)}</span>;
+}
+```
 
 ## Develop and publish
 
