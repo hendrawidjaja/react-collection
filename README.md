@@ -34,8 +34,10 @@ Override any design token:
 | Item | What it does |
 |---|---|
 | `OtpInput` | One-digit boxes: auto-advance, paste spreading, arrows, Backspace, `onComplete` |
+| `Badge`, `StatusBadge` | Tone pill; `StatusBadge` maps `snake_case` statuses to tones |
 | `EmptyState` | Empty list placeholder with icon, title, description, CTA slot |
 | `Skeleton`, `Loading` | Shimmer block and an accessible loading region. The only loading indicator in the package (no spinners). |
+| `ToastProvider`, `useToast` | Stacked auto-dismiss toasts |
 
 ### Hooks (`/hooks`)
 
@@ -58,6 +60,7 @@ Override any design token:
 | `toInstant`, `isHappeningSoon` | `datetime-local` → zoned ISO; "starts soon" window |
 | `createServerClock` | Device clock corrected by server time |
 | `copyToClipboard`, `toClipboardText` | Never-throwing clipboard copy |
+| `detectMimeFromBytes`, `isAllowedMime` | Magic-number file type check |
 | `isValidUuid`, `isValidSlug`, `isValidEmail`, `isNonEmpty`, `matchesBlacklist`, `normalizeName` | Validators; leetspeak-aware blacklist |
 | `sanitizeRichText`, `toRenderableHtml`, `escapeHtml`, `isSafeUrl`, … | Allowlist HTML sanitizer for `dangerouslySetInnerHTML` |
 

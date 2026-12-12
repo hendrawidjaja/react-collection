@@ -1,0 +1,32 @@
+/* Badge */
+.rc-badge {
+  align-items: center;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  display: inline-flex;
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 0.125rem 0.5rem;
+  text-transform: capitalize;
+}
+.rc-badge--neutral {
+  background: var(--rc-surface-2);
+  border-color: var(--rc-border);
+  color: var(--rc-muted);
+}
+.rc-badge--accent {
+  background: color-mix(in srgb, var(--rc-accent) 14%, transparent);
+  color: var(--rc-accent);
+}
+.rc-badge--success {
+  background: color-mix(in srgb, var(--rc-success) 14%, transparent);
+  color: var(--rc-success);
+}
+.rc-badge--warning {
+  background: color-mix(in srgb, var(--rc-warning) 14%, transparent);
+  color: var(--rc-warning);
+}
+.rc-badge--danger {
+  background: color-mix(in srgb, var(--rc-danger) 14%, transparent);
+  color: var(--rc-danger);
+}
