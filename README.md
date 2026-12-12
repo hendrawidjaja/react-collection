@@ -43,12 +43,17 @@ Override any design token:
 | `useKeyPress`, `useEscapeKey` | Document key listener, case-insensitive, stable handler ref, `enabled` flag |
 | `useOutsideClick` | Callback on pointerdown outside a ref |
 | `useConfirm` | Headless state for `ConfirmModal`, awaits async `onConfirm` |
+| `useMounted` | `true` after hydration |
 
 ### Utils (`/utils`, server-safe)
 
 | Item | What it does |
 |---|---|
 | `cn` | Dependency-free `clsx` |
+| `formatCurrency`, `formatIDR` | `Intl` money formatting, NaN-safe |
+| `formatDateInZone` | Format in a fixed IANA zone (default Asia/Jakarta) |
+| `countdownLabel` | `HH:MM:SS` / `Nd HH:MM:SS` |
+| `createServerClock` | Device clock corrected by server time |
 | `copyToClipboard`, `toClipboardText` | Never-throwing clipboard copy |
 | `isValidUuid`, `isValidSlug`, `isValidEmail`, `isNonEmpty`, `matchesBlacklist`, `normalizeName` | Validators; leetspeak-aware blacklist |
 
