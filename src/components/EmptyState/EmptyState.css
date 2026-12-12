@@ -1,0 +1,26 @@
+/* Empty state */
+.rc-empty {
+  align-items: center;
+  background: var(--rc-surface);
+  border: 1px dashed var(--rc-border);
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  justify-content: center;
+  padding: 3rem 1.5rem;
+  text-align: center;
+}
+.rc-empty__icon {
+  color: var(--rc-muted);
+}
+.rc-empty__title {
+  color: var(--rc-text);
+  font-weight: 600;
+  margin: 0;
+}
+.rc-empty__description {
+  color: var(--rc-muted);
+  font-size: 0.875rem;
+  margin: 0;
+}

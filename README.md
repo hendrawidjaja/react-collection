@@ -29,6 +29,13 @@ Override any design token:
 
 ## What's inside
 
+### Components (`/components`)
+
+| Item | What it does |
+|---|---|
+| `OtpInput` | One-digit boxes: auto-advance, paste spreading, arrows, Backspace, `onComplete` |
+| `EmptyState` | Empty list placeholder with icon, title, description, CTA slot |
+
 ### Hooks (`/hooks`)
 
 | Item | What it does |
@@ -41,6 +48,7 @@ Override any design token:
 
 | Item | What it does |
 |---|---|
+| `cn` | Dependency-free `clsx` |
 | `copyToClipboard`, `toClipboardText` | Never-throwing clipboard copy |
 | `isValidUuid`, `isValidSlug`, `isValidEmail`, `isNonEmpty`, `matchesBlacklist`, `normalizeName` | Validators; leetspeak-aware blacklist |
 

@@ -1,0 +1,24 @@
+/* OTP */
+.rc-otp__boxes {
+  display: flex;
+  gap: 0.5rem;
+}
+.rc-otp__box {
+  background: var(--rc-surface);
+  border: 1px solid var(--rc-border);
+  border-radius: var(--rc-radius);
+  color: var(--rc-text);
+  font: inherit;
+  font-size: 1.25rem;
+  font-weight: 600;
+  height: 3rem;
+  text-align: center;
+  width: 2.75rem;
+}
+.rc-otp__box:focus {
+  border-color: var(--rc-accent);
+  outline: 2px solid color-mix(in srgb, var(--rc-accent) 30%, transparent);
+}
+.rc-otp__box--error {
+  border-color: var(--rc-danger);
+}
