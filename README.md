@@ -33,10 +33,12 @@ Override any design token:
 
 | Item | What it does |
 |---|---|
+| `Button` | Variants `primary/secondary/danger/ghost/plain/icon`, sizes `sm–xl`, `isLoading` (skeleton shimmer), `fullWidth`, `ref` as a prop |
 | `OtpInput` | One-digit boxes: auto-advance, paste spreading, arrows, Backspace, `onComplete` |
 | `Badge`, `StatusBadge` | Tone pill; `StatusBadge` maps `snake_case` statuses to tones |
 | `EmptyState` | Empty list placeholder with icon, title, description, CTA slot |
 | `Skeleton`, `Loading` | Shimmer block and an accessible loading region. The only loading indicator in the package (no spinners). |
+| `EditableTitle` | Heading with pencil → input; Enter saves, Escape cancels |
 | `ToastProvider`, `useToast` | Stacked auto-dismiss toasts |
 
 ### Hooks (`/hooks`)
