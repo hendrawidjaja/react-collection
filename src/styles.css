@@ -4,6 +4,7 @@
 @import "./components/Button/Button.css";
 @import "./components/EditableTitle/EditableTitle.css";
 @import "./components/EmptyState/EmptyState.css";
+@import "./components/Modal/Modal.css";
 @import "./components/OtpInput/OtpInput.css";
 @import "./components/SegmentedControl/SegmentedControl.css";
 @import "./components/Skeleton/Skeleton.css";

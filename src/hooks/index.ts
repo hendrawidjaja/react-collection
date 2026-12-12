@@ -1,3 +1,4 @@
+export * from "./useBodyScrollLock";
 export * from "./useConfirm";
 export * from "./useCopyToClipboard";
 export * from "./useKeyPress";

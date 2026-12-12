@@ -34,6 +34,7 @@ Override any design token:
 | Item | What it does |
 |---|---|
 | `Button` | Variants `primary/secondary/danger/ghost/plain/icon`, sizes `sm–xl`, `isLoading` (skeleton shimmer), `fullWidth`, `ref` as a prop |
+| `Modal` | Native `<dialog>`: top layer, focus trap, ESC, backdrop close (`closedby` + pointer fallback), `actions` / `footer` / `footerStart`, scroll lock, children unmount when closed |
 | `OtpInput` | One-digit boxes: auto-advance, paste spreading, arrows, Backspace, `onComplete` |
 | `SegmentedControl` | Toggle-button group; `appearance="pill"` or `"tabs"` |
 | `Badge`, `StatusBadge` | Tone pill; `StatusBadge` maps `snake_case` statuses to tones |
@@ -41,6 +42,7 @@ Override any design token:
 | `Skeleton`, `Loading` | Shimmer block and an accessible loading region. The only loading indicator in the package (no spinners). |
 | `EditableTitle` | Heading with pencil → input; Enter saves, Escape cancels |
 | `ToastProvider`, `useToast` | Stacked auto-dismiss toasts |
+| `Box` | Polymorphic `as` wrapper with typed props |
 
 ### Hooks (`/hooks`)
 
@@ -54,6 +56,7 @@ Override any design token:
 | `useCopyToClipboard` | `copy(value)` + `copied` flag |
 | `useServerTime` | Ticking server-aligned `now` for countdowns |
 | `useMounted` | `true` after hydration |
+| `useBodyScrollLock` | Lock page scroll while true |
 
 ### Utils (`/utils`, server-safe)
 
