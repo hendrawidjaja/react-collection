@@ -33,7 +33,9 @@ Override any design token:
 
 | Item | What it does |
 |---|---|
+| `useKeyPress`, `useEscapeKey` | Document key listener, case-insensitive, stable handler ref, `enabled` flag |
 | `useOutsideClick` | Callback on pointerdown outside a ref |
+| `useConfirm` | Headless state for `ConfirmModal`, awaits async `onConfirm` |
 
 ### Utils (`/utils`, server-safe)
 
